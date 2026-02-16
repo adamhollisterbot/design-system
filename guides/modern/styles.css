@@ -72,10 +72,10 @@
   --color-border-strong: #D1D5DB;
 
   /* Accent */
-  --color-accent: #14B8A6;
-  --color-accent-hover: #0D9488;
-  --color-accent-subtle: #CCFBF1;
-  --color-accent-muted: #5EEAD4;
+  --color-accent: #6366F1;
+  --color-accent-hover: #4F46E5;
+  --color-accent-subtle: #E0E7FF;
+  --color-accent-muted: #A5B4FC;
 
   /* Status */
   --color-success: #10B981;
@@ -120,10 +120,10 @@
   --color-border-strong: #3D3D47;
 
   /* Accent */
-  --color-accent: #2DD4BF;
-  --color-accent-hover: #5EEAD4;
-  --color-accent-subtle: #134E4A;
-  --color-accent-muted: #0D9488;
+  --color-accent: #818CF8;
+  --color-accent-hover: #A5B4FC;
+  --color-accent-subtle: #312E81;
+  --color-accent-muted: #6366F1;
 
   /* Status */
   --color-success: #34D399;

@@ -5,7 +5,7 @@ A sleek, professional design system with sophisticated light and dark modes.
 ## Design Philosophy
 
 - **Typography:** Inter (modern, readable, professional)
-- **Accent:** Teal (#14B8A6) - modern, trustworthy, fresh
+- **Accent:** Indigo (#6366F1) - modern, trustworthy, fresh
 - **Light Mode:** Off-white backgrounds, subtle borders, rich black text
 - **Dark Mode:** Rich dark grays, softer contrast, easy on eyes
 - **Elevation:** Layered shadows for depth
